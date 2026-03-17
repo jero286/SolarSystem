@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es_AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema Solar Plus</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="System.css" />
+  </head>
+  <body>
+    <nav class="navbar" id="navbar">
+      <span class="navbar-title">✦ RUMBO A LAS ESTRELLAS ✦</span>
+    </nav>
+
+    <header class="site-header" id="top">
+      <h1 class="site-title">Rumbo a las estrellas</h1>
+      <p class="site-subtitle">Explorá nuestro sistema solar</p>
+    </header>
+
+    <section class="hero" id="hero">
+      <canvas id="spaceCanvas"></canvas>
+
+      <div class="hero-solar" id="solarSystem">
+        <div class="sun" id="sunBtn">
+          <div class="sun-glow"></div>
+          <div class="sun-label">SOL</div>
+        </div>
+      </div>
+
+      <div class="planet-panel" id="planetPanel">
+        <div class="planet-panel-dot" id="panelDot"></div>
+        <div class="planet-panel-name" id="panelName">Marte</div>
+        <div class="planet-panel-cta" id="panelCta">
+          ¿Querés saber más sobre este planeta?
+        </div>
+        <button class="planet-panel-btn" id="panelBtn">¡Explorá! →</button>
+      </div>
+    </section>
+
+    <section class="section intro-section" id="introduccion">
+      <div class="section-inner">
+        <h2 class="section-title">¿Qué es el Sistema Solar?</h2>
+        <div class="intro-content">
+          <div class="intro-text">
+            <p>
+              Nuestro sistema solar es un enorme conjunto de planetas, lunas,
+              asteroides y cometas que orbitan alrededor de una estrella llamada
+              <strong>Sol</strong>. Se formó hace aproximadamente
+              <strong>4.600 millones de años</strong> a partir de una nube de
+              gas y polvo cósmico que comenzó a colapsar por su propia gravedad.
+            </p>
+            <p>
+              El Sol concentra el <strong>99,8% de toda la masa</strong> del
+              sistema solar. Su gravedad es tan poderosa que mantiene a todos
+              los planetas en órbita, incluso a Neptuno, que está a más de 4.500
+              millones de kilómetros de distancia.
+            </p>
+            <p>
+              Existen <strong>8 planetas</strong> en nuestro sistema solar,
+              divididos en planetas terrestres (rocosos y pequeños, cerca del
+              Sol) y planetas gaseosos (enormes y formados por gas, más lejos
+              del Sol).
+            </p>
+          </div>
+          <div class="intro-stats">
+            <div class="stat-card">
+              <span class="stat-number">8</span>
+              <span class="stat-label">Planetas</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">4.600M</span>
+              <span class="stat-label">Años de edad</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">99,8%</span>
+              <span class="stat-label">Masa del Sol</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">200+</span>
+              <span class="stat-label">Lunas conocidas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section planets-section" id="planetas">
+      <div class="section-inner">
+        <h2 class="section-title">Los Planetas</h2>
+
+        <p class="section-desc">
+          Hacé click en un planeta para conocerlo en detalle
+        </p>
+
+        <div class="planet-selector" id="planetSelector"></div>
+
+        <div class="planet-detail" id="planetDetail">
+          <div class="planet-detail-visual" id="detailVisual"></div>
+          <div class="planet-detail-info" id="detailInfo">
+            <h3 class="planet-detail-name" id="detailName">
+              Seleccioná un planeta
+            </h3>
+            <p class="planet-detail-desc" id="detailDesc">
+              Hacé click en cualquier planeta arriba para ver su información.
+            </p>
+            <div class="planet-detail-stats" id="detailStats"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section curiosities-section" id="curiosidades">
+      <div class="section-inner">
+        <h2 class="section-title">Datos Curiosos</h2>
+        <p class="section-desc">Tocá cada tarjeta para descubrir el secreto</p>
+        <div class="curiosity-grid" id="curiosityGrid"></div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="section-inner">
+        <h2 class="section-title">Quiz Espacial</h2>
+        <p class="section-desc">
+          ¿Cuánto aprendiste? ¡Poné a prueba tus conocimientos!
+        </p>
+        <div class="quiz-container" id="quizContainer"></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-title">✦ RUMBO A LAS ESTRELLAS ✦</div>
+        <div class="footer-info">
+          Proyecto educativo personal &nbsp;·&nbsp; Información basada en
+          fuentes de la NASA y la ESA
+        </div>
+        <div class="footer-credit">
+          Hecho con ♥ por Jerónimo Cruz &nbsp;·&nbsp; 2025
+        </div>
+        <div class="footer-quote">
+          "El cosmos está dentro de nosotros. Estamos hechos de materia
+          estelar." — Carl Sagan
+        </div>
+      </div>
+    </footer>
+
+    <button class="fab" id="fabBtn" aria-label="Volver arriba">↑</button>
+
+    <script src="System.js"></script>
+  </body>
+</html>
